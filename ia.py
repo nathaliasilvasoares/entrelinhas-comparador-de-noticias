@@ -1,3 +1,4 @@
+import os
 import time
 
 import streamlit as st
@@ -6,7 +7,16 @@ from google import genai
 MODELOS = ["gemini-3.1-flash-lite", "gemini-3.5-flash"]
 ESPERAS = [0, 8, 20]
 
-client = genai.Client()  # lê a chave da variável GEMINI_API_KEY
+
+def _chave():
+    # no servidor, a chave vem do cofre (secrets); no seu computador, da variável do Windows
+    try:
+        return st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        return os.environ.get("GEMINI_API_KEY")
+
+
+client = genai.Client(api_key=_chave())
 
 
 def _temporario(erro):
