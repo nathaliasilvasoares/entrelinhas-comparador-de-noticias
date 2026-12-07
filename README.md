@@ -2,6 +2,16 @@
 
 Comparador de notícias com IA. O Entrelinhas lê as notícias de 19 portais brasileiros e internacionais, encontra o mesmo fato noticiado em portais diferentes e usa o Google Gemini para mostrar o que todos trazem, o que só um portal traz e como o tom muda de um para o outro.
 
+## Prévia
+
+![Página inicial](imagens/inicio.png)
+
+![Comparação automática: o mesmo fato em portais diferentes](imagens/comparar.png)
+
+![Resultado da comparação feita pela IA](imagens/comparar-resultado.png)
+
+![Histórico de comparações](imagens/historico.png)
+
 ## Funcionalidades
 
 - **Início**: notícias de todos os portais misturadas, com filtro por assunto.
